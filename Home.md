@@ -1,1 +1,1 @@
-Welcome to the GAPP wiki!
+The home of the GAPP website can be found at [http://gapp.globalcaching.eu](http://gapp.globalcaching.eu)
