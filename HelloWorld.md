@@ -1,4 +1,17 @@
-Below you see the content of the HelloWorld example.
+Below you see the content of the HelloWorld example. This is a plugin derived from the GlobalcachingApplication.Utils.BasePlugin.Plugin.
+
+            public override bool Initialize(ICore core)
+This method is called when the plugin needs tio initialize. Here you add the actions the plugin can perform, add additional text to the Core.LanguageItems and optionally perform other initialization if needed.
+
+            public override PluginType PluginType
+Set the plugin type. This mostly determinens were in the menu of the main screen this action will be added.
+
+        public override bool Action(string action)
+This method is called when the user actives the menu item or by another plugin. Here you check which action to perform and execute it.
+
+        LanguageSupport.Instance.GetTranslation(sometext)
+Text that is presented to the user should be translated to the active language. The text is translatable by adding it to the Core.LanguageItems. To get the translated text, you call Framework.Utils.LanguageSupport.Instance.GetTranslation()
+
 
     using System;
     using System.Collections.Generic;
