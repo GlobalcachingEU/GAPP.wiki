@@ -37,4 +37,11 @@ Thread method:
         }
 
 ### Importing/Exporting data
-A lot of times you have to import or export data.
+A lot of times you have to import or export data. There are base plugins that helps you with this. Use Utils.BasePlugin.BaseImportFilter or Utils.BasePlugin.BaseExportFilter as a base class for your plugin.
+
+From within the UI Context (most likely the Action methos, you call PerformImport or PerformExport to start your background action. To implement your import or export, you override the ImportMethos or ExportMethod.
+
+        protected override void ImportMethod()
+        {
+             //perform your action
+        }
