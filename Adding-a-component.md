@@ -13,3 +13,6 @@ The runtime application has a fixed folder structure. Plugins go into the Plugin
 The application never depends on any of the plugins or plugin dependencies. Therefore, you have to add a post build to copy the assembly to the correct folder.
 **Build configurations**
 Create an x86 and x64 build configuration and be sure the build checkbox is set for all (also Debug and Release)
+
+### Dependencies
+A plugin should only be dependent on GlobalcachingApplication.Framework and any of the supporting assemblies like GlobalcachingApplication.Utils. Plugins may never be dependent (at compile time) of another plugin. Use reflection if you want to use another plugin from within a plugin and be aware that the plugin might not be available.
