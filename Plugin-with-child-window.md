@@ -85,7 +85,7 @@ A typical window plugin form should look like this (you can use this as a templa
 
 A typical window plugin should look like this (you can use this as a template):
 
-    public class Attachements : Utils.BasePlugin.BaseUIChildWindow
+    public class Example : Utils.BasePlugin.BaseUIChildWindow
     {
         public const string ACTION_SHOW = "Example";
 
