@@ -64,7 +64,7 @@ A typical window plugin form should look like this (you can use this as a templa
             }
         }
 
-        private void AttachementsForm_LocationChanged(object sender, EventArgs e)
+        private void ExampleForm_LocationChanged(object sender, EventArgs e)
         {
             if (WindowState == FormWindowState.Normal)
             {
@@ -73,7 +73,15 @@ A typical window plugin form should look like this (you can use this as a templa
             }
         }
 
-        private void AttachementsForm_FormClosing(object sender, FormClosingEventArgs e)
+        private void ExampleForm_SizeChanged(object sender, EventArgs e)
+        {
+            if (WindowState == FormWindowState.Normal)
+            {
+                Properties.Settings.Default.WindowPos = this.Bounds;
+                Properties.Settings.Default.Save();
+            }
+        }
+        private void ExampleForm_FormClosing(object sender, FormClosingEventArgs e)
         {
             if (e.CloseReason == CloseReason.UserClosing)
             {
