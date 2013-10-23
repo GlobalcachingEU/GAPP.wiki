@@ -5,7 +5,7 @@ Each plugin is independent at design time. If a plugin wants functionality of an
 **Design constraints:**
 
 To simplify the design, almost all **events** from Core should be triggered on **UI context**.
-This means that changing data, like adding geocaches, should prevent triggering events in case it is done in a separate thread. To prevent data (e.q. Framework.Data.Geocache or Framework.Data.GeocacheCollection) from triggering events when changing data, you can use the **BeginUpdate()**. After finishing modifying the data, you can call **EndUpdate()**. The EndUpdate will trigger an event if data has changed. Therefore the EndData() should always be called within the UI context.
+This means that changing data, like adding geocaches, should prevent triggering events in case it is done in a separate thread. To prevent data (e.q. Framework.Data.Geocache or Framework.Data.GeocacheCollection) from triggering events when changing data, you can use the **BeginUpdate()**. After finishing modifying the data, you can call **EndUpdate()**. The EndUpdate will trigger an event if data has changed. Therefore the EndUpdate() should always be called within the UI context.
 
 **Utils contains helpers for this:**
 
