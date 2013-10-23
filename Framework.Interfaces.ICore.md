@@ -28,3 +28,15 @@ This property returns the current/active settings folder.
         Framework.Data.LogTypeCollection LogTypes { get; }
         Framework.Data.WaypointTypeCollection WaypointTypes { get; }
 
+Each container has events that indicate change of data. Also, each container (and its containing objects) has the methods BeginUpdate() and EndUpdate().
+
+### Often used properties
+        event EventArguments.GeocacheEventHandler ActiveGeocacheChanged;
+        Framework.Data.Geocache ActiveGeocache { get; set; }
+
+A plugin can set the current active geocache by setting Core.ActibeGeocache. Plugins that need to act on changing of the active geocache should subscribe to the event ActiveGeocacheChanged.
+
+        CultureInfo SelectedLanguage { get; set; }
+        event EventHandler SelectedLanguageChanged;
+
+Language support for setting the active language or getting an event when the active language has been changed.
