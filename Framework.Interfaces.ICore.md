@@ -9,7 +9,7 @@ This method returns all available plugins of a specific type.
 
         List<IPlugin> GetPlugins();
 
-This method return a list of all available plugins
+This method returns a list of all available plugins
 
         string PluginDataPath { get; set; }
 
@@ -34,7 +34,7 @@ Each container has events that indicate change of data. Also, each container (an
         event EventArguments.GeocacheEventHandler ActiveGeocacheChanged;
         Framework.Data.Geocache ActiveGeocache { get; set; }
 
-A plugin can set the current active geocache by setting Core.ActibeGeocache. Plugins that need to act on changing of the active geocache should subscribe to the event ActiveGeocacheChanged.
+A plugin can set the current active geocache by setting Core.ActiveGeocache. Plugins that need to act on changing of the active geocache should subscribe to the event ActiveGeocacheChanged.
 
         CultureInfo SelectedLanguage { get; set; }
         event EventHandler SelectedLanguageChanged;
