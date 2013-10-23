@@ -24,3 +24,5 @@ The HelloWorld script would look like this:
             return true;
         }
     }
+
+Scripts should be placed into the Scripts folder within the Core.PluginDataPath.
