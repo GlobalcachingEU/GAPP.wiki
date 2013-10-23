@@ -1,7 +1,7 @@
 Below you see the content of the HelloWorld example. This is a plugin derived from the GlobalcachingApplication.Utils.BasePlugin.Plugin.
 
             public override bool Initialize(ICore core)
-This method is called when the plugin needs tio initialize. Here you add the actions the plugin can perform, add additional text to the Core.LanguageItems and optionally perform other initialization if needed.
+This method is called when the plugin needs to initialize. Here you add the actions the plugin can perform, add additional text to the Core.LanguageItems and optionally perform other initialization if needed.
 
             public override PluginType PluginType
 Set the plugin type. This mostly determinens were in the menu of the main screen this action will be added.
