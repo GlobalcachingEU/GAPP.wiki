@@ -1,4 +1,4 @@
-This page contains some often used scenarios like importing data or showing a progress bar.
+This page contains some often used scenarios like importing data or showing a progress bar. These are all related to GAPP and not GAPPSF. GAPPSF has a totally different architecture and uses features of .NET 4.5 (like async and await).
 
 ### Changing data in the background
 Long operations should be performed outside the UI context to prevent blocking the User Interface.
