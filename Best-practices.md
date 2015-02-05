@@ -9,16 +9,7 @@ Starting the thread from within UI context
 
                         using (Utils.FrameworkDataUpdater upd = new Utils.FrameworkDataUpdater(Core))
                         {
-                            _actionReady = new ManualResetEvent(false);
-                            Thread thrd = new Thread(new ThreadStart(this.threadMethod));
-                            thrd.Start();
-                            while (!_actionReady.WaitOne(10))
-                            {
-                                System.Windows.Forms.Application.DoEvents();
-                            }
-                            thrd.Join();
-                            _actionReady.Dispose();
-                            _actionReady = null;
+                            await Task.Run(() => { threadMethod(); });
                         }
 
 
