@@ -61,7 +61,7 @@ This folder contains optional plugins that will not be available within the defa
 This application will delete the settings folders (.NET application settings folder and the default GAPP settings folder).
 
 ### Setup
-This folder contains the WiX setup project. This project has been created with SharpDevelop 4.3
+This folder contains the WiX setup project. The setup will be created if the Release is build and requires Wix Toolkit 3.9
 
 ### SharpZipLib
 This folder contains the SharpZipLib assembly
